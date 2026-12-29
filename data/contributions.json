@@ -1,22 +1,22 @@
 {
   "username": "riskyakbar15",
-  "generated_at": "2026-12-28T04:45:50Z",
+  "generated_at": "2026-12-29T05:54:02Z",
   "range": {
     "start": "2025-12-28",
+    "end": "2026-12-29"
+  },
+  "total_contributions": 5000,
+  "active_days": 221,
+  "avg_per_active_day": 22.6,
+  "current_streak": {
+    "length": 176,
+    "start": "2026-07-06",
     "end": "2026-12-28"
   },
-  "total_contributions": 4999,
-  "active_days": 220,
-  "avg_per_active_day": 22.7,
-  "current_streak": {
-    "length": 175,
-    "start": "2026-07-06",
-    "end": "2026-12-27"
-  },
   "longest_streak": {
-    "length": 175,
+    "length": 176,
     "start": "2026-07-06",
-    "end": "2026-12-27"
+    "end": "2026-12-28"
   },
   "best_day": {
     "date": "2026-12-01",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 1881
+      "total": 1882
     }
   ],
   "days": [
@@ -1539,6 +1539,10 @@
     },
     {
       "date": "2026-12-28",
+      "count": 1
+    },
+    {
+      "date": "2026-12-29",
       "count": 0
     }
   ]
